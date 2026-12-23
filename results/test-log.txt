@@ -1,0 +1,16 @@
+SWYNEX VLSI INTERNSHIP - TASK 02 VALIDATION LOG
+Logic: Y = (~reset) & enable & input_a & input_b
+Check type: Python CSV/reference-model validation
+Note: This log is not evidence of HDL simulation.
+
+Supplied data rows checked: 16
+Supplied data matches: 16/16
+
+Required validation-template cases:
+T01 | T08 | expected=1 | observed=1 | PASS
+T02 | S01 | expected=MISSING_INPUT: input_a | observed=MISSING_INPUT: input_a | PASS
+T03 | S02 | expected=INVALID_INPUT: input_a=2 | observed=INVALID_INPUT: input_a=2 | PASS
+
+Python reference-model result: 16/16 PASS
+Required validation-template result: 3/3 PASS
+HDL testbench status: NOT RUN in this environment; run it in Vivado or Icarus Verilog.

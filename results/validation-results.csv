@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (source case T08),1,1,PASS,results/truth-table.csv (T08); results/test-log.txt
+T02,Missing or empty input (synthetic S01),MISSING_INPUT: input_a,MISSING_INPUT: input_a,PASS,results/validation-results.csv; results/test-log.txt
+T03,Constraint violation (synthetic S02),INVALID_INPUT: input_a=2,INVALID_INPUT: input_a=2,PASS,results/validation-results.csv; results/test-log.txt

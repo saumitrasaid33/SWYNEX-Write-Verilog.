@@ -1,0 +1,4 @@
+HDL simulator availability was checked during package preparation.
+No Icarus Verilog, Verilator, or Yosys executable was available in this environment.
+The Verilog testbench is supplied but has NOT been run here.
+Do not claim HDL simulation passed until you run the testbench in Vivado or an HDL simulator.
